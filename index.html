@@ -103,7 +103,7 @@
   <li><strong>Comunicaciones que envías:</strong> pedidos nuevos o modificados, solicitudes de presupuesto, quejas, reclamaciones y sugerencias.</li>
   <li><strong>Solicitudes sin cuenta:</strong> si envías una solicitud de pedido o presupuesto sin tener una cuenta, te pedimos tu nombre, un número de teléfono y, opcionalmente, un correo electrónico, junto con el asunto y la descripción de tu solicitud.</li>
   <li><strong>Notificaciones:</strong> el identificador del dispositivo para recibir notificaciones (token) y tus preferencias sobre qué avisos quieres recibir.</li>
-  <li><strong>Datos técnicos:</strong> dirección IP y registros de acceso que genera el servidor (fecha y hora, recurso solicitado y resultado), que usamos por motivos de seguridad, prevención de abusos y diagnóstico de errores.</li>
+  <li><strong>Datos técnicos:</strong> dirección IP y registros de acceso que genera el servidor (fecha y hora, recurso solicitado, resultado y el agente de usuario, es decir, el nombre y la versión de la aplicación y del sistema operativo), que usamos por motivos de seguridad, prevención de abusos y diagnóstico de errores.</li>
 </ul>
 <!-- CONFIRMAR: que el servidor no geolocaliza las direcciones IP. Si lo hiciera, hay que declararlo como ubicación aproximada en App Store Connect -->
 <p>La App no accede a tu ubicación, contactos, fotos ni micrófono, ni recoge datos para publicidad. No usamos la dirección IP para determinar tu ubicación ni para analítica.</p>
@@ -167,8 +167,7 @@
   <tbody>
     <tr><td>Cuenta y preferencias de notificación</td><td>Mientras tu cuenta esté activa</td></tr>
     <tr><td>Solicitudes de acceso rechazadas</td><td>90 días desde el rechazo</td></tr>
-    <!-- REVISAR: sustituye el texto entre corchetes por el plazo real antes de publicar -->
-    <tr><td>Solicitudes de pedido o presupuesto enviadas sin cuenta</td><td>90 días</td></tr>
+    <tr><td>Solicitudes de pedido o presupuesto enviadas sin cuenta</td><td>90 días desde que las recibimos</td></tr>
     <tr><td>Token del dispositivo</td><td>Hasta que cierres sesión, desactives las notificaciones o el token deje de ser válido</td></tr>
     <tr><td>Facturas, albaranes, presupuestos y pedidos</td><td>Durante la relación comercial y después, bloqueados, durante los plazos legales: hasta 6 años (Código de Comercio) y 4 años (normativa tributaria)</td></tr>
     <tr><td>Quejas, reclamaciones y sugerencias</td><td>Hasta resolverlas y después, bloqueadas, mientras puedan derivarse responsabilidades legales</td></tr>
